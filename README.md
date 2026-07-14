@@ -1,6 +1,6 @@
 # Hi there, I'm Nabeel 👋
 
-Computer Science Student | Looking for Internships
+CS Student @ JMU | Exploring Software & AI
 
 📍 Northern Virginia · 🎓 James Madison University
 
